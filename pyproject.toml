@@ -1,0 +1,7 @@
+[project]
+name = "hae-pharmacology"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["numpy","pandas","scipy","certifi","requests","gemmi","rdkit","dimorphite-dl","matplotlib","pillow","markdown","pymupdf"]
+[tool.uv]
+package = false

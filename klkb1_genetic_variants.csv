@@ -1,0 +1,59 @@
+record,gene,uniprot,ensembl,disease_id,disease,score,refseq,hgvs_c,hgvs_p,vcv,rsid,uniprot_position,features,classification,review,conditions
+association,SERPING1,P05155,ENSG00000149131,MONDO_0019623,hereditary angioedema,0.7282130750578926,,,,,,,,,,
+association,SERPING1,P05155,ENSG00000149131,MONDO_0012526,hereditary angioedema type 3,0.4638898066390331,,,,,,,,,,
+association,SERPING1,P05155,ENSG00000149131,MONDO_0033946,hereditary angioedema with C1Inh deficiency,0.8279655874844271,,,,,,,,,,
+association,SERPING1,P05155,ENSG00000149131,MONDO_0015053,hereditary angioedema type 1,0.7500419784146606,,,,,,,,,,
+association,SERPING1,P05155,ENSG00000149131,MONDO_0015054,hereditary angioedema type 2,0.6144417122618234,,,,,,,,,,
+association,SERPING1,P05155,ENSG00000149131,MONDO_0100567,,,,,,,,,,,,
+variant,SERPING1,P05155,ENSG00000149131,,,,NM_000062.3,c.1396C>T,p.Arg466Cys,VCV000003947.43,rs28940870,466.0,Chain Plasma protease C1 inhibitor | Site Reactive bond for chymotrypsin | Site Cleavage; by C1S | Site Reactive bond | PF00079 Serpin (serine protease inhibitor) (146-498),Pathogenic,"criteria provided, multiple submitters, no conflicts",C1 inhibitor deficiency | Hereditary angioedema type 1 | SERPING1-related disorder | not provided
+variant,SERPING1,P05155,ENSG00000149131,,,,NM_000062.3,c.1397G>A,p.Arg466His,VCV000003946.17,rs121907948,466.0,Chain Plasma protease C1 inhibitor | Site Reactive bond for chymotrypsin | Site Cleavage; by C1S | Site Reactive bond | PF00079 Serpin (serine protease inhibitor) (146-498),Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",C1 inhibitor deficiency | Hereditary angioedema type 1 | Hereditary angioedema types I and II | Inborn genetic diseases | SERPING1-related disorder | not provided
+variant,SERPING1,P05155,ENSG00000149131,,,,NM_000062.3,c.1396C>A,p.Arg466Ser,VCV000003948.2,rs28940870,466.0,Chain Plasma protease C1 inhibitor | Site Reactive bond for chymotrypsin | Site Cleavage; by C1S | Site Reactive bond | PF00079 Serpin (serine protease inhibitor) (146-498),Pathogenic,no assertion criteria provided,Hereditary C1 esterase inhibitor deficiency - dysfunctional factor
+variant,SERPING1,P05155,ENSG00000149131,,,,NM_000062.3,c.1397G>T,p.Arg466Leu,VCV000068247.6,rs121907948,466.0,Chain Plasma protease C1 inhibitor | Site Reactive bond for chymotrypsin | Site Cleavage; by C1S | Site Reactive bond | PF00079 Serpin (serine protease inhibitor) (146-498),Likely pathogenic,"criteria provided, single submitter",not provided
+variant,SERPING1,P05155,ENSG00000149131,,,,NM_000062.3,c.1289T>A,p.Leu430Gln,VCV000068244.3,rs281875174,430.0,Chain Plasma protease C1 inhibitor | PF00079 Serpin (serine protease inhibitor) (146-498),Pathogenic,"criteria provided, single submitter",Hereditary angioedema type 1
+variant,SERPING1,P05155,ENSG00000149131,,,,NM_000062.3,c.1361T>A,p.Val454Glu,VCV000003953.2,rs121907949,454.0,Chain Plasma protease C1 inhibitor | PF00079 Serpin (serine protease inhibitor) (146-498),Pathogenic,no assertion criteria provided,Hereditary C1 esterase inhibitor deficiency - dysfunctional factor
+variant,SERPING1,P05155,ENSG00000149131,,,,NM_000062.3,c.1372G>A,p.Ala458Thr,VCV000003945.2,rs121907947,458.0,Chain Plasma protease C1 inhibitor | PF00079 Serpin (serine protease inhibitor) (146-498),Pathogenic,no assertion criteria provided,Hereditary C1 esterase inhibitor deficiency - dysfunctional factor
+variant,SERPING1,P05155,ENSG00000149131,,,,NM_000062.3,c.461A>G,p.Tyr154Cys,VCV000068251.4,rs281875168,154.0,Chain Plasma protease C1 inhibitor | PF00079 Serpin (serine protease inhibitor) (146-498),Pathogenic,"criteria provided, single submitter",Hereditary angioedema type 1
+variant,SERPING1,P05155,ENSG00000149131,,,,NM_000062.3,c.550G>A,p.Gly184Arg,VCV000068253.48,rs281875170,184.0,Chain Plasma protease C1 inhibitor | PF00079 Serpin (serine protease inhibitor) (146-498),Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",Hereditary angioedema type 1 | SERPING1-related disorder | not provided
+variant,SERPING1,P05155,ENSG00000149131,,,,NM_000062.3,c.689T>C,p.Leu230Pro,VCV000068254.3,rs281875171,230.0,Chain Plasma protease C1 inhibitor | PF00079 Serpin (serine protease inhibitor) (146-498),Pathogenic,"criteria provided, single submitter",Hereditary angioedema type 1
+variant,SERPING1,P05155,ENSG00000149131,,,,NM_000062.3,c.587T>A,p.Ile196Asn,VCV000252940.3,rs1554995255,196.0,Chain Plasma protease C1 inhibitor | PF00079 Serpin (serine protease inhibitor) (146-498),Likely pathogenic,"criteria provided, single submitter",Angioedema
+association,F12,P00748,ENSG00000131187,MONDO_0019623,hereditary angioedema,0.6767057822594303,,,,,,,,,,
+association,F12,P00748,ENSG00000131187,MONDO_0012526,hereditary angioedema type 3,0.776687931027073,,,,,,,,,,
+association,F12,P00748,ENSG00000131187,MONDO_0033946,,,,,,,,,,,,
+association,F12,P00748,ENSG00000131187,MONDO_0015053,,,,,,,,,,,,
+association,F12,P00748,ENSG00000131187,MONDO_0015054,,,,,,,,,,,,
+association,F12,P00748,ENSG00000131187,MONDO_0100567,,,,,,,,,,,,
+variant,F12,P00748,ENSG00000131187,,,,NM_000505.4,c.983C>A,p.Thr328Lys,VCV000001169.39,rs118204456,328.0,Chain Coagulation factor XIIa heavy chain | Region Disordered | Glycosylation O-linked (GalNAc...) threonine,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",F12-related disorder | Factor XII deficiency disease | Hereditary angioedema type 3 | Hereditary angioedema types I and II | Hereditary angioneurotic edema | Vascular skin disorders | not provided
+variant,F12,P00748,ENSG00000131187,,,,NM_000505.4,c.983C>G,p.Thr328Arg,VCV000001170.5,rs118204456,328.0,Chain Coagulation factor XIIa heavy chain | Region Disordered | Glycosylation O-linked (GalNAc...) threonine,Pathogenic,"criteria provided, single submitter",Angioedema | Factor XII deficiency disease | Hyperbilirubinemia | Hypertensive disorder | Urticaria
+association,PLG,P00747,ENSG00000122194,MONDO_0019623,hereditary angioedema,0.7369935145518369,,,,,,,,,,
+association,PLG,P00747,ENSG00000122194,MONDO_0012526,hereditary angioedema type 3,0.0014783194187388072,,,,,,,,,,
+association,PLG,P00747,ENSG00000122194,MONDO_0033946,hereditary angioedema with C1Inh deficiency,0.031266455706325774,,,,,,,,,,
+association,PLG,P00747,ENSG00000122194,MONDO_0015053,hereditary angioedema type 1,0.04495569352384713,,,,,,,,,,
+association,PLG,P00747,ENSG00000122194,MONDO_0015054,hereditary angioedema type 2,0.04495569352384713,,,,,,,,,,
+association,PLG,P00747,ENSG00000122194,MONDO_0100567,hereditary angioedema with normal C1Inh,0.033070005397187116,,,,,,,,,,
+variant,PLG,P00747,ENSG00000122194,,,,NM_000301.5,c.988A>G,p.Lys330Glu,VCV000590291.20,rs889957249,330.0,Chain Plasminogen | Chain Angiostatin | Chain Plasmin | Chain Plasmin heavy chain A | Domain Kringle 3 | PF00051 Kringle domain (275-352),Pathogenic,"criteria provided, multiple submitters, no conflicts","Angioedema, hereditary, 4 | PLG-related disorder | Plasminogen deficiency, type I | not provided"
+association,ANGPT1,Q15389,ENSG00000154188,MONDO_0019623,hereditary angioedema,0.38839379419622255,,,,,,,,,,
+association,ANGPT1,Q15389,ENSG00000154188,MONDO_0012526,hereditary angioedema type 3,0.1478319418738807,,,,,,,,,,
+association,ANGPT1,Q15389,ENSG00000154188,MONDO_0033946,,,,,,,,,,,,
+association,ANGPT1,Q15389,ENSG00000154188,MONDO_0015053,,,,,,,,,,,,
+association,ANGPT1,Q15389,ENSG00000154188,MONDO_0015054,,,,,,,,,,,,
+association,ANGPT1,Q15389,ENSG00000154188,MONDO_0100567,,,,,,,,,,,,
+variant,ANGPT1,Q15389,ENSG00000154188,,,,NM_001146.5,c.1151G>A,p.Arg384Gln,VCV000778400.33,rs146465357,384.0,"Chain Angiopoietin-1 | Domain Fibrinogen C-terminal | PF00147 Fibrinogen beta and gamma chains, C-terminal globular domain (284-495)",Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications","Agammaglobulinemia 7, autosomal recessive | Hereditary angioedema type 3 | not provided"
+association,KNG1,P01042,ENSG00000113889,MONDO_0019623,hereditary angioedema,0.4579250617810322,,,,,,,,,,
+association,KNG1,P01042,ENSG00000113889,MONDO_0012526,,,,,,,,,,,,
+association,KNG1,P01042,ENSG00000113889,MONDO_0033946,hereditary angioedema with C1Inh deficiency,0.004506821005738447,,,,,,,,,,
+association,KNG1,P01042,ENSG00000113889,MONDO_0015053,hereditary angioedema type 1,0.0022174791281082107,,,,,,,,,,
+association,KNG1,P01042,ENSG00000113889,MONDO_0015054,,,,,,,,,,,,
+association,KNG1,P01042,ENSG00000113889,MONDO_0100567,hereditary angioedema with normal C1Inh,0.0,,,,,,,,,,
+variant,KNG1,P01042,ENSG00000113889,,,,NM_001102416.3,c.1136T>A,p.Met379Lys,VCV001162306.3,rs765933558,379.0,Chain Kininogen-1 | Chain Kininogen-1 heavy chain | Peptide T-kinin | Site Cleavage; by kallikrein,Pathogenic,no assertion criteria provided,"Angioedema, hereditary, 6"
+association,KLKB1,P03952,ENSG00000164344,MONDO_0019623,hereditary angioedema,0.5900947433118963,,,,,,,,,,
+association,KLKB1,P03952,ENSG00000164344,MONDO_0012526,,,,,,,,,,,,
+association,KLKB1,P03952,ENSG00000164344,MONDO_0033946,,,,,,,,,,,,
+association,KLKB1,P03952,ENSG00000164344,MONDO_0015053,,,,,,,,,,,,
+association,KLKB1,P03952,ENSG00000164344,MONDO_0015054,,,,,,,,,,,,
+association,KLKB1,P03952,ENSG00000164344,MONDO_0100567,,,,,,,,,,,,
+association,BDKRB2,P30411,ENSG00000168398,MONDO_0019623,hereditary angioedema,0.5802539506765142,,,,,,,,,,
+association,BDKRB2,P30411,ENSG00000168398,MONDO_0012526,,,,,,,,,,,,
+association,BDKRB2,P30411,ENSG00000168398,MONDO_0033946,,,,,,,,,,,,
+association,BDKRB2,P30411,ENSG00000168398,MONDO_0015053,,,,,,,,,,,,
+association,BDKRB2,P30411,ENSG00000168398,MONDO_0015054,,,,,,,,,,,,
+association,BDKRB2,P30411,ENSG00000168398,MONDO_0100567,hereditary angioedema with normal C1Inh,0.0,,,,,,,,,,

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite the author, manuscript title, and DOI when referencing this preprint."
+title: "Kallikrein and bradykinin B2 blockade in hereditary angioedema: exosome miRNA, safety reporting and ligand burial"
+type: software
+authors:
+  - family-names: "Bailey"
+    given-names: "Jacob M."
+    affiliation: "Independent Researcher"
+    email: "jacob.michael.bailey@gmail.com"
+    orcid: "https://orcid.org/0009-0000-6433-5772"
+version: "1.0.0"
+date-released: "2026-12-07"
+doi: "10.5281/zenodo.24925577"
+repository-code: "https://github.com/jmbailey-bio/KLKB1"
+license: "MIT"
