@@ -3,7 +3,7 @@
 Passed internal AI review (2026-12-07).
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24925577.svg)](https://doi.org/10.5281/zenodo.24925577)
-[![Verified Reproducible](https://github.com/jmbailey-bio/KLKB1/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/KLKB1/actions/workflows/verify.yml)
+[![Source and artifact checks](https://github.com/jmbailey-bio/KLKB1/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/KLKB1/actions/workflows/verify.yml)
 
 This preprint compares published hereditary angioedema trial endpoints with three separate public-data analyses: plasma-exosome miRNA in GSE270837, 2026 spontaneous reports for six US products, and ligand burial in 2026 kallikrein and bradykinin B2 receptor structures. The six KLKB1-OPT compounds are computational substitutions, not tested inhibitors.
 
