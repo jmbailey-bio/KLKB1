@@ -1,5 +1,7 @@
 # Kallikrein and bradykinin B2 blockade in hereditary angioedema
 
+Passed internal AI review (2026-12-07).
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24925577.svg)](https://doi.org/10.5281/zenodo.24925577)
 [![Verified Reproducible](https://github.com/jmbailey-bio/KLKB1/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/KLKB1/actions/workflows/verify.yml)
 
